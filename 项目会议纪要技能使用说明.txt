@@ -1,0 +1,16 @@
+Project Meeting Minutes from Transcripts 使用说明
+
+这个 Codex 技能把项目会议文字稿整理成正式中文纪要，保留每位发言人的要点、各话题的结论、未答清的问题，以及行动项和负责人。
+
+安装（只需一次）
+把随附的 ZIP 文件放进 Codex 能访问的项目文件夹，发给 Codex 这句话：
+“请解压 project-meeting-minutes-from-transcripts.zip，把里面包含 SKILL.md 的整个技能文件夹安装到我的个人技能目录 ~/.agents/skills/。”
+也可以手动解压并复制。装好后，目录结构应是 .agents/skills/project-meeting-minutes-from-transcripts/SKILL.md。如果技能暂未显示，重启 Codex。
+
+使用
+把会议文字稿附到 Codex 对话里，或告诉它文件位置，然后发送：
+“请用 $project-meeting-minutes-from-transcripts 把这份会议文字稿整理成完整纪要，列清讨论结果、待确认问题、行动项和负责人。”
+同一场会议分成几段时，把文件一起交给它，注明先后顺序。
+
+输出
+你会拿到两个主文件名相同的文件：Word（.docx）方便阅读、编辑和分发；Markdown（.md）方便交给 AI 检索或继续分析。两份都包含完整纪要，章节顺序和标题层级一致。
